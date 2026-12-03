@@ -1,1 +1,20 @@
-Welcome to the Malawi Tourism Council website — your guide to discovering Malawi, the Warm Heart of Africa.This website was built to showcase the beauty, culture, and adventure that Malawi has to offer to both local and international visitors. From the sparkling waters of Lake Malawi to the towering peaks of Mount Mulanje, Malawi is full of unforgettable experiences, and this site brings them all together in one place.Visitors can explore popular destinations, learn about Malawi's rich culture and history, view stunning landscapes, and get useful travel information to help plan their trip.What you will find on the site:Destinations: Lake Malawi, Mulanje Mountain, Liwonde National Park, Nyika Plateau, and moreCulture & Heritage: Music, food, traditions, and local communitiesTravel Guide: Tips on where to go, when to visit, and what to doGallery: Beautiful photos showcasing Malawi's nature and peopleThe goal of this project is to promote Malawi as a top tourism destination and make it easier for travellers to discover and enjoy everything the country has to offer.Built with HTML, CSS, and JavaScript.
+# Malawi Tourism Council Website
+
+This repository contains the static website for Malawi Tourism Council.
+
+## View the website
+
+Open `index.html` from a downloaded ZIP archive, or visit the GitHub Pages URL after Pages deployment completes:
+
+https://kk-de-coder.github.io/Malawi-Tourism-Council-website/
+
+The HTML files use relative links and should remain in the repository root. Keep the `images/` and `js/` folders beside the HTML files.
+
+## Deployment
+
+The `.github/workflows/pages.yml` workflow deploys the repository root to GitHub Pages whenever changes are pushed to `main`.
+
+## Recent fix
+
+- Added GitHub Pages deployment configuration
+- Added `.nojekyll` so static HTML, CSS, and JavaScript are served without Jekyll processing
