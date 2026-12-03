@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Malawi Tourism Council</title>
+
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+
+    <style>
+
+        /* General page background and typography styles */
+        body {
+            background-color: #f5f6f8;
+        }
+
+        .top-bar {
+            background-color: #292d32;
+            font-size: 13px;
+        }
+
+        /* Slider images fill the carousel while keeping their original proportions */
+        .hero-img {
+            width: 100%;
+            height: clamp(340px, 48vw, 560px);
+            object-fit: cover;
+            object-position: center;
+            filter: brightness(68%);
+        }
+
+        /* Keep the slider content neatly clipped to the carousel area */
+        #heroCarousel {
+            overflow: hidden;
+        }
+
+        .carousel-item {
+            background-color: #20252a;
+        }
+
+        .carousel-caption {
+            text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
+        }
+
+        .carousel-caption .btn {
+            text-shadow: none;
+        }
+
+        .carousel-caption {
+            text-align: left;
+            left: 8%;
+            right: 40%;
+            bottom: 65px;
+        }
+
+        .carousel-caption h1 {
+            font-size: 55px;
+            font-weight: bold;
+        }
+
+        /* Image sizing and overlay styling for the featured destination cards */
+        .highlight-img {
+            height: 170px;
+            object-fit: cover;
+        }
+
+        .highlight-card {
+            border: none;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .highlight-card .card-img-overlay {
+            background: linear-gradient(
+                transparent 30%,
+                rgba(0, 0, 0, 0.8)
+            );
+            display: flex;
+            flex-direction: column;
+            justify-content: end;
+        }
+
+        .footer {
+            background-color: #292d32;
+            letter-spacing: 5px;
+        }
+
+        .navbar-brand {
+            font-size: 22px;
+        }
+
+        .nav-link {
+            font-weight: 500;
+        }
+
+        /* Adjust the slider layout and text for tablet and mobile screens */
+        @media (max-width: 768px) {
+
+            /* Slider images fill the carousel while keeping their original proportions */
+        .hero-img {
+                height: 360px;
+            }
+
+            .carousel-caption {
+                left: 10%;
+                right: 10%;
+                bottom: 35px;
+            }
+
+            .carousel-caption h1 {
+                font-size: clamp(27px, 7vw, 36px);
+            }
+
+            .carousel-caption p {
+                font-size: 1rem !important;
+                line-height: 1.35;
+            }
+
+            .carousel-caption .btn {
+                padding: 0.65rem 1.1rem !important;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- Top bar: displays the tourism council contact details and social icons -->
+<div class="top-bar text-white py-2">
+
+    <div class="container-fluid px-4">
+
+        <div class="row align-items-center">
+
+            <div class="col-md-8">
+
+                <span class="me-3">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    Lilongwe, Malawi
+                </span>
+
+                <span class="me-3">
+                    <i class="bi bi-telephone-fill"></i>
+                    +265 1 771 000
+                </span>
+
+                <span>
+                    <i class="bi bi-envelope-fill"></i>
+                    info@malawitourism.mw
+                </span>
+
+            </div>
+
+
+            <div class="col-md-4 text-md-end mt-2 mt-md-0">
+
+                <i class="bi bi-facebook me-3"></i>
+                <i class="bi bi-instagram me-3"></i>
+                <i class="bi bi-youtube me-3"></i>
+                <i class="bi bi-twitter-x"></i>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- Main navigation: links visitors to the different tourism pages -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white">
+
+    <div class="container-fluid px-4">
+
+        <a class="navbar-brand fw-bold text-dark" href="#">
+
+            <i class="bi bi-globe-americas text-success fs-2"></i>
+
+            <span class="ms-2">
+                MALAWI
+                <small class="d-block text-muted"
+                style="font-size: 11px;">
+                    TOURISM COUNCIL
+                </small>
+            </span>
+
+        </a>
+
+
+        <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNavbar">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link active px-3" href="index.html">
+                        Home
+                    </a>
+                </li>
+
+
+                <li class="nav-item dropdown">
+
+                    <a class="nav-link dropdown-toggle px-3"
+                    href="#" data-bs-toggle="dropdown">
+
+                        Discover Malawi
+
+                    </a>
+
+                    <ul class="dropdown-menu">
+
+                        <li>
+                            <a class="dropdown-item" href="lake-malawi.html">
+                                Lake Malawi
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="national-parks.html">
+                                National Parks
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="mountains.html">
+                                Mountains
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </li>
+
+
+                <li class="nav-item dropdown">
+
+                    <a class="nav-link dropdown-toggle px-3"
+                    href="#" data-bs-toggle="dropdown">
+
+                        Plan Your Trip
+
+                    </a>
+
+                    <ul class="dropdown-menu">
+
+                        <li>
+                            <a class="dropdown-item" href="accommodation.html">
+                                Accommodation
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="travel-information.html">
+                                Travel Information
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </li>
+
+
+                <li class="nav-item">
+                    <a class="nav-link px-3" href="events.html">
+                        Events
+                    </a>
+                </li>
+
+
+                <li class="nav-item">
+                    <a class="nav-link px-3" href="about.html">
+                        About Us
+                    </a>
+                </li>
+
+
+                <li class="nav-item">
+                    <a class="nav-link px-3" href="contact.html">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+</div>
+
+    </div>
+
+</nav>
+
+
+
+<!-- Hero image slider: presents three featured Malawi tourism experiences -->
+<div id="heroCarousel"
+class="carousel slide"
+data-bs-ride="carousel">
+
+
+    <!-- Slider indicators allow visitors to select a particular slide -->
+    <div class="carousel-indicators">
+
+        <button type="button"
+        data-bs-target="#heroCarousel"
+        data-bs-slide-to="0"
+        class="active"></button>
+
+        <button type="button"
+        data-bs-target="#heroCarousel"
+        data-bs-slide-to="1"></button>
+
+        <button type="button"
+        data-bs-target="#heroCarousel"
+        data-bs-slide-to="2"></button>
+
+    </div>
+
+
+
+    <!-- Slider content: each carousel item contains an image, text and a page link -->
+    <div class="carousel-inner">
+
+
+        <!-- First slide: introduces Malawi and links to travel information -->
+        <div class="carousel-item active">
+
+            <img src="images/WhatsApp Image 2026-12-02 at 14.59.54.jpeg"
+            class="d-block w-100 hero-img"
+            alt="Lake Malawi">
+
+            <div class="carousel-caption">
+
+                <h5 class="text-warning">
+                    Explore • Experience • Enjoy
+                </h5>
+
+                <h1>
+                    Discover
+                    <span class="text-warning">Malawi</span>
+                </h1>
+
+                <p class="fs-5">
+                    Breathtaking landscapes, vibrant culture
+                    and unforgettable adventures.
+                </p>
+
+                <a href="travel-information.html" class="btn btn-warning rounded-pill px-4 py-3">
+
+                    <i class="bi bi-airplane-fill"></i>
+                    Plan Your Trip
+                    <i class="bi bi-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Second slide: highlights Malawi’s mountains -->
+        <!-- Third slide: promotes wildlife and national parks -->
+        <div class="carousel-item">
+
+            <img src="images/WhatsApp Image 2026-11-30 at 08.55.59.jpeg"
+            class="d-block w-100 hero-img"
+            alt="Mount Mulanje">
+
+            <div class="carousel-caption">
+
+                <h5 class="text-warning">
+                    Explore • Adventure • Discover
+                </h5>
+
+                <h1>
+                    Experience
+                    <span class="text-warning">Nature</span>
+                </h1>
+
+                <p class="fs-5">
+                    Discover the magnificent mountains
+                    and natural beauty of Malawi.
+                </p>
+
+                <a href="mountains.html" class="btn btn-warning rounded-pill px-4 py-3">
+                    Explore More
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="carousel-item">
+
+            <img src="images/WhatsApp Image 2026-12-02 at 15.01.22.jpeg"
+            class="d-block w-100 hero-img"
+            alt="Malawi wildlife">
+
+            <div class="carousel-caption">
+
+                <h5 class="text-warning">
+                    Explore • Wildlife • Adventure
+                </h5>
+
+                <h1>
+                    Discover
+                    <span class="text-warning">Wildlife</span>
+                </h1>
+
+                <p class="fs-5">
+                    Experience the amazing wildlife
+                    and national parks of Malawi.
+                </p>
+
+                <a href="national-parks.html" class="btn btn-warning rounded-pill px-4 py-3">
+                    Discover More
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- Previous and next controls let visitors move through the slides -->
+    <button class="carousel-control-prev"
+    type="button"
+    data-bs-target="#heroCarousel"
+    data-bs-slide="prev">
+
+        <span class="carousel-control-prev-icon"></span>
+
+    </button>
+
+
+
+    <button class="carousel-control-next"
+    type="button"
+    data-bs-target="#heroCarousel"
+    data-bs-slide="next">
+
+        <span class="carousel-control-next-icon"></span>
+
+    </button>
+
+
+</div>
+
+
+
+<!-- Malawi highlights: showcases three popular destinations -->
+<section class="container-fluid px-4 py-4" id="destinations">
+
+    <div class="row align-items-center mb-3">
+
+        <div class="col-8">
+
+            <h2 class="fw-bold text-dark mb-0">
+
+                <span class="text-warning">|</span>
+                Malawi Highlights
+
+            </h2>
+
+            <p class="text-muted mb-0">
+                Top destinations and experiences
+            </p>
+
+        </div>
+
+
+        <div class="col-4 text-end">
+
+            <a href="lake-malawi.html"
+            class="btn btn-dark rounded-pill px-4">
+
+                View More
+                <i class="bi bi-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="row g-3">
+
+
+        <div class="col-md-4">
+
+            <div class="card highlight-card text-white">
+
+                <img src="images/WhatsApp Image 2026-11-30 at 09.03.08.jpeg"
+                class="card-img highlight-img"
+                alt="Lake Malawi">
+
+                <div class="card-img-overlay">
+
+                    <h5 class="card-title fw-bold">
+
+                        <i class="bi bi-geo-alt-fill"></i>
+                        Lake Malawi
+
+                    </h5>
+
+                    <p class="card-text small fst-italic">
+                        Clear waters, endless beauty
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="col-md-4">
+
+            <div class="card highlight-card text-white">
+
+                <img src="images/WhatsApp Image 2026-11-30 at 09.05.13.jpeg"
+                class="card-img highlight-img"
+                alt="Malawi wildlife">
+
+                <div class="card-img-overlay">
+
+                    <h5 class="card-title fw-bold">
+
+                        <i class="bi bi-geo-alt-fill"></i>
+                        Majete Wildlife Reserve
+
+                    </h5>
+
+                    <p class="card-text small fst-italic">
+                        Get closer to nature
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="col-md-4">
+
+            <div class="card highlight-card text-white">
+
+                <img src="images/WhatsApp Image 2026-11-30 at 09.11.05.jpeg"
+                class="card-img highlight-img"
+                alt="Mount Mulanje">
+
+                <div class="card-img-overlay">
+
+                    <h5 class="card-title fw-bold">
+
+                        <i class="bi bi-geo-alt-fill"></i>
+                        Mulanje Mountain
+
+                    </h5>
+
+                    <p class="card-text small fst-italic">
+                        Hike. Explore. Discover.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- Footer: closing message displayed at the bottom of the homepage -->
+<footer class="footer text-white text-center py-3 mt-2">
+
+    <div class="container">
+
+        <p class="mb-0">
+
+            VISIT MALAWI
+            <span class="text-warning mx-2">•</span>
+            DISCOVER MORE
+
+        </p>
+        <p class="small mb-0 mt-2">Made by Kuleza Kaunda.</p>
+
+    </div>
+
+</footer>
+
+
+
+<!-- Bootstrap JavaScript enables the responsive navigation menu and carousel controls -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Malawi Tourism Council</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<style>
+body{background:#f5f6f8;color:#29332e}
+.top-bar{background:#28332e;font-size:13px}
+.navbar-brand{font-size:22px;line-height:1.05}
+.nav-link{font-weight:500}
+.navbar .dropdown-menu{border:0;box-shadow:0 8px 24px rgba(0,0,0,.12);border-radius:8px}
+.page-banner{min-height:290px;background:linear-gradient(90deg,rgba(15,35,27,.82),rgba(15,35,27,.25)),url('images/about-banner.jpg') center/cover;display:flex;align-items:end}
+.page-banner .container{padding-bottom:34px}
+.page-banner h1{font-size:clamp(2.2rem,5vw,3.4rem);font-weight:800}
+.gold{color:#e6a817}
+.section-kicker{color:#b98208;font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.8rem}
+.section-title{font-weight:800;color:#26352c}
+.content-card{border:0;border-radius:12px;overflow:hidden;box-shadow:0 5px 20px rgba(24,48,35,.08)}
+.content-card img{height:210px;object-fit:cover}
+.feature-icon{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#174b32;color:#fff;font-size:1.35rem;flex-shrink:0}
+.btn-gold{background:#e6a817;color:#243128;border:0;font-weight:600}
+.btn-gold:hover{background:#cc9410;color:#fff}
+.site-footer{background:#174b32;color:#fff}
+.site-footer a{color:#e9eee9;text-decoration:none}
+.site-footer a:hover{color:#ffc107}
+.breadcrumb a{color:#fff;text-decoration:none}
+.form-control{padding:.75rem}
+@media(max-width:767px){.top-bar .social{margin-top:8px}.page-banner{min-height:230px}}
+</style>
+
+</head>
+<body>
+
+<div class="top-bar text-white py-2">
+ <div class="container-fluid px-4"><div class="row align-items-center">
+  <div class="col-md-8 small">
+   <span class="me-3"><i class="bi bi-geo-alt-fill"></i> Malawi</span>
+   <span class="me-3"><i class="bi bi-telephone-fill"></i> Tourism information</span>
+   <span><i class="bi bi-envelope-fill"></i> Contact the tourism team</span>
+  </div>
+  <div class="col-md-4 text-md-end social">
+   <i class="bi bi-facebook me-3"></i><i class="bi bi-instagram me-3"></i><i class="bi bi-youtube me-3"></i><i class="bi bi-twitter-x"></i>
+  </div>
+ </div></div>
+</div>
+<!-- Main navigation -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+ <div class="container-fluid px-4">
+  <a class="navbar-brand fw-bold text-dark d-flex align-items-center" href="index.html">
+   <i class="bi bi-globe-americas text-success fs-2 me-2"></i>
+   <span>MALAWI<small class="d-block text-muted" style="font-size:10px;letter-spacing:1px">TOURISM COUNCIL</small></span>
+  </a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="mainNavbar">
+   <ul class="navbar-nav ms-auto align-items-lg-center">
+    <li class="nav-item"><a class="nav-link px-lg-3" href="index.html">Home</a></li>
+    <li class="nav-item dropdown">
+     <a class="nav-link dropdown-toggle px-lg-3" href="#" id="discoverMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">Discover Malawi</a>
+     <ul class="dropdown-menu" aria-labelledby="discoverMenu">
+      <li><a class="dropdown-item" href="lake-malawi.html">Lake Malawi</a></li>
+      <li><a class="dropdown-item" href="national-parks.html">National Parks</a></li>
+      <li><a class="dropdown-item" href="mountains.html">Mountains</a></li>
+     </ul>
+    </li>
+    <li class="nav-item dropdown">
+     <a class="nav-link dropdown-toggle px-lg-3" href="#" id="planMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">Plan Your Trip</a>
+     <ul class="dropdown-menu" aria-labelledby="planMenu">
+      <li><a class="dropdown-item" href="accommodation.html">Accommodation</a></li>
+      <li><a class="dropdown-item" href="travel-information.html">Travel Information</a></li>
+     </ul>
+    </li>
+    <li class="nav-item"><a class="nav-link px-lg-3" href="events.html">Events</a></li>
+    <li class="nav-item"><a class="nav-link px-lg-3 active fw-bold text-success" href="about.html" aria-current="page">About Us</a></li>
+    <li class="nav-item"><a class="nav-link px-lg-3" href="contact.html">Contact</a></li>
+   </ul>
+  </div>
+ </div>
+</nav>
+<!-- Page banner introduces the About Us section -->
+<header class="page-banner" style="background-image:linear-gradient(90deg,rgba(15,35,27,.84),rgba(15,35,27,.22)),url('images/about-banner.jpg')">
+ <div class="container text-white">
+  <div class="breadcrumb small mb-2"><a href="index.html">Home</a> <span class="mx-2">/</span><span class="gold">About Us</span></div>
+  <h1>About Us</h1><p class="lead mb-0">Learn about Malawi, its tourism experiences and the purpose of this website.</p>
+ </div>
+</header>
+
+<!-- Introduction: explains the purpose and identity of the tourism website -->
+<section class="container py-5">
+ <div class="row align-items-center g-4">
+  <div class="col-lg-6">
+   <p class="section-kicker mb-2">Who we are</p><h2 class="section-title mb-3">Sharing the beauty of the Warm Heart of Africa</h2>
+   <p class="text-muted">Malawi is known for its welcoming people, beautiful landscapes, rich cultural heritage and remarkable natural attractions. The Malawi Tourism Council website brings these experiences together in one place and encourages visitors to discover more of the country.</p>
+   <p class="text-muted">Through tourism information and destination highlights, this platform aims to help travellers explore Malawi while appreciating the communities, environments and traditions that make it special.</p>
+  </div>
+  <div class="col-lg-6"><img src="images/WhatsApp Image 2026-12-01 at 16.36.26.jpeg" class="img-fluid rounded-3 shadow" alt="Malawian culture and hospitality"></div>
+ </div>
+</section>
+<section class="container pb-5">
+ <div class="text-center mb-4"><p class="section-kicker">Our direction</p><h2 class="section-title">Vision, mission and values</h2></div>
+ <div class="row g-4">
+  <div class="col-md-4"><div class="content-card bg-white p-4 h-100"><div class="feature-icon mb-3"><i class="bi bi-binoculars"></i></div><h4 class="fw-bold">Our Vision</h4><p class="text-muted mb-0">To see Malawi recognized as a memorable destination for its natural beauty, wildlife, culture and warm hospitality.</p></div></div>
+  <div class="col-md-4"><div class="content-card bg-white p-4 h-100"><div class="feature-icon mb-3"><i class="bi bi-bullseye"></i></div><h4 class="fw-bold">Our Mission</h4><p class="text-muted mb-0">To showcase Malawi's tourism experiences and make useful destination information accessible to visitors.</p></div></div>
+  <div class="col-md-4"><div class="content-card bg-white p-4 h-100"><div class="feature-icon mb-3"><i class="bi bi-heart"></i></div><h4 class="fw-bold">Our Values</h4><p class="text-muted mb-0">Hospitality, respect for culture, environmental responsibility, inclusion and quality visitor experiences.</p></div></div>
+ </div>
+</section>
+<section class="container pb-5"><div class="row align-items-center g-4"><div class="col-lg-5"><img src="images/WhatsApp Image 2026-12-01 at 16.40.52.jpeg" class="img-fluid rounded-3 shadow" alt="Malawi landscape"></div><div class="col-lg-7"><p class="section-kicker">Why Malawi</p><h2 class="section-title">A country of many experiences</h2><p class="text-muted">From lakeside relaxation and mountain adventures to wildlife viewing and cultural events, Malawi offers a range of experiences for different kinds of travellers. We invite you to explore the destinations featured on this website and plan a visit that suits your interests.</p><a href="lake-malawi.html" class="btn btn-gold rounded-pill px-4">Explore destinations <i class="bi bi-arrow-right"></i></a></div></div></section>
+
+
+<!-- Footer with the website’s closing information and navigation -->
+<footer class="site-footer pt-5 pb-3 mt-5">
+ <div class="container"><div class="row g-4">
+  <div class="col-md-4"><h5 class="fw-bold">MALAWI TOURISM COUNCIL</h5><p class="small mb-0">Discover the Warm Heart of Africa. Explore our landscapes, wildlife, culture and welcoming communities.</p></div>
+  <div class="col-md-2"><h6 class="fw-bold">Explore</h6><p class="mb-2"><a href="lake-malawi.html">Lake Malawi</a></p><p class="mb-2"><a href="national-parks.html">National Parks</a></p><p class="mb-2"><a href="mountains.html">Mountains</a></p></div>
+  <div class="col-md-3"><h6 class="fw-bold">Plan Your Trip</h6><p class="mb-2"><a href="accommodation.html">Accommodation</a></p><p class="mb-2"><a href="travel-information.html">Travel Information</a></p><p class="mb-2"><a href="events.html">Events</a></p></div>
+  <div class="col-md-3"><h6 class="fw-bold">Get in touch</h6><p class="small mb-2"><i class="bi bi-envelope gold me-2"></i>Use the Contact page for enquiries</p><a href="contact.html" class="btn btn-gold rounded-pill px-3">Contact Us <i class="bi bi-arrow-right"></i></a></div>
+ </div><hr class="border-light opacity-50 mt-4"><p class="text-center small mb-0">&copy; 2026 Malawi Tourism Council. Prototype website. Made by Kuleza Kaunda.</p></div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body></html>
